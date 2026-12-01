@@ -1,6 +1,6 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (30/11/2026 16:53 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (01/12/2026 18:00 GMT+7)
 
-- Tổng số mã đủ điều kiện thanh khoản phân tích: **130 mã**
+- Tổng số mã đủ điều kiện thanh khoản phân tích: **126 mã**
 - Số mã đạt chuẩn **Swing Trading**: **1 mã**
 - Số mã đạt chuẩn **Đầu tư cơ bản**: **0 mã**
 
@@ -10,7 +10,7 @@
 
 | Mã | Sàn | Giá | RS Rating | GTGD 20P (Tỷ) | ATR (%) | Vol/TB20 | Biên độ 5P | Tín hiệu nổi bật |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **VPL** | HOSE | 95,300 | **94** | 58.5 | 2.35% | 0.82x | 6.3% | Test hỗ trợ MA20 |
+| **VPL** | HOSE | 95,300 | **94** | 55.4 | 2.35% | 0.67x | 6.3% | Test hỗ trợ MA20 |
 
 ---
 
@@ -24,5 +24,5 @@
 
 ### Nhật ký nguồn dữ liệu (Chẩn đoán kỹ thuật)
 - **Nguồn danh sách mã:** Vietcap (1517 mã)
-- **Nguồn dữ liệu giá thành công:** DNSE: 129 mã, Yahoo: 1 mã
+- **Nguồn dữ liệu giá thành công:** DNSE: 125 mã, Yahoo: 1 mã
 - **Số mã lấy được chỉ số cơ bản (FA):** 0 mã
