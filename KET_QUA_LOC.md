@@ -1,7 +1,7 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (01/12/2026 18:00 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (02/12/2026 17:56 GMT+7)
 
 - Tổng số mã đủ điều kiện thanh khoản phân tích: **126 mã**
-- Số mã đạt chuẩn **Swing Trading**: **1 mã**
+- Số mã đạt chuẩn **Swing Trading**: **3 mã**
 - Số mã đạt chuẩn **Đầu tư cơ bản**: **0 mã**
 
 ---
@@ -10,7 +10,9 @@
 
 | Mã | Sàn | Giá | RS Rating | GTGD 20P (Tỷ) | ATR (%) | Vol/TB20 | Biên độ 5P | Tín hiệu nổi bật |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **VPL** | HOSE | 95,300 | **94** | 55.4 | 2.35% | 0.67x | 6.3% | Test hỗ trợ MA20 |
+| **VPL** | HOSE | 95,300 | **94** | 56.2 | 2.44% | 1.59x | 6.3% | Test hỗ trợ MA20 |
+| **VPI** | HOSE | 57,800 | **92** | 91.5 | 2.43% | 0.86x | 4.84% | Nền giá siết chặt | Test hỗ trợ MA20 | Sát đỉnh 52W |
+| **OCB** | HOSE | 10,650 | **82** | 15.3 | 2.15% | 1.49x | 5.16% | Nền giá siết chặt | Test hỗ trợ MA20 |
 
 ---
 
