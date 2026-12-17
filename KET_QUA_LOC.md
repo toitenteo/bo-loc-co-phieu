@@ -1,6 +1,6 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (16/12/2026 16:24 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (17/12/2026 16:19 GMT+7)
 
-- Tổng số mã đủ điều kiện thanh khoản phân tích: **119 mã**
+- Tổng số mã đủ điều kiện thanh khoản phân tích: **122 mã**
 - Số mã đạt chuẩn **Swing Trading**: **6 mã**
 - Số mã đạt chuẩn **Đầu tư cơ bản**: **0 mã**
 
@@ -10,12 +10,12 @@
 
 | Mã | Sàn | Giá | RS Rating | GTGD 20P (Tỷ) | ATR (%) | Vol/TB20 | Biên độ 5P | Tín hiệu nổi bật |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KLB** | HOSE | 22,000 | **99** | 38.5 | 5.54% | 0.8x | 25.45% | Sát đỉnh 52W |
-| **MSB** | HOSE | 15,650 | **97** | 125.6 | 2.22% | 0.68x | 2.24% | Nền giá siết chặt | Sát đỉnh 52W |
-| **NVB** | HNX | 17,000 | **94** | 29.4 | 5.88% | 2.87x | 11.18% | Bùng nổ Vol (2.87x) | Sát đỉnh 52W |
-| **VIC** | HOSE | 243,500 | **93** | 409.0 | 2.98% | 0.77x | 6.78% | Test hỗ trợ MA20 |
-| **VPI** | HOSE | 62,800 | **92** | 114.8 | 3.03% | 1.44x | 8.12% | Sát đỉnh 52W |
-| **NAF** | HOSE | 54,200 | **91** | 36.0 | 2.34% | 0.97x | 5.35% | Nền giá siết chặt | Sát đỉnh 52W |
+| **KLB** | HOSE | 22,300 | **99** | 40.9 | 5.78% | 0.98x | 23.32% | Sát đỉnh 52W |
+| **MSB** | HOSE | 15,750 | **97** | 122.5 | 2.21% | 0.69x | 1.9% | Nền giá siết chặt | Sát đỉnh 52W |
+| **NVB** | HNX | 18,500 | **96** | 37.8 | 5.91% | 3.38x | 19.46% | Bùng nổ Vol (3.38x) | Sát đỉnh 52W |
+| **VIC** | HOSE | 243,800 | **93** | 399.6 | 2.71% | 0.6x | 6.77% | Test hỗ trợ MA20 |
+| **VPI** | HOSE | 62,800 | **92** | 120.9 | 3.05% | 1.43x | 8.12% | Sát đỉnh 52W |
+| **NAF** | HOSE | 53,700 | **91** | 38.0 | 2.32% | 1.53x | 6.33% | Sát đỉnh 52W |
 
 ---
 
@@ -29,5 +29,5 @@
 
 ### Nhật ký nguồn dữ liệu (Chẩn đoán kỹ thuật)
 - **Nguồn danh sách mã:** Vietcap (1516 mã)
-- **Nguồn dữ liệu giá thành công:** DNSE: 119 mã
+- **Nguồn dữ liệu giá thành công:** DNSE: 122 mã
 - **Số mã lấy được chỉ số cơ bản (FA):** 0 mã
