@@ -1,7 +1,7 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (18/12/2026 16:16 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (21/12/2026 16:31 GMT+7)
 
-- Tổng số mã đủ điều kiện thanh khoản phân tích: **122 mã**
-- Số mã đạt chuẩn **Swing Trading**: **6 mã**
+- Tổng số mã đủ điều kiện thanh khoản phân tích: **123 mã**
+- Số mã đạt chuẩn **Swing Trading**: **9 mã**
 - Số mã đạt chuẩn **Đầu tư cơ bản**: **0 mã**
 
 ---
@@ -10,12 +10,15 @@
 
 | Mã | Sàn | Giá | RS Rating | GTGD 20P (Tỷ) | ATR (%) | Vol/TB20 | Biên độ 5P | Tín hiệu nổi bật |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KLB** | HOSE | 22,900 | **99** | 43.9 | 5.91% | 0.9x | 15.5% | Sát đỉnh 52W |
-| **MSB** | HOSE | 15,900 | **97** | 126.8 | 2.1% | 1.6x | 2.2% | Bùng nổ Vol (1.6x) | Nền giá siết chặt | Sát đỉnh 52W |
-| **NVB** | HNX | 18,100 | **96** | 39.2 | 6.43% | 1.44x | 22.1% | Đạt chuẩn Trend |
-| **VIC** | HOSE | 243,000 | **94** | 396.6 | 2.51% | 1.01x | 6.79% | Test hỗ trợ MA20 |
-| **NAF** | HOSE | 56,100 | **92** | 42.4 | 2.43% | 1.64x | 8.2% | Bùng nổ Vol (1.64x) | Sát đỉnh 52W |
-| **VPI** | HOSE | 60,000 | **91** | 118.4 | 3.48% | 1.05x | 6.5% | Test hỗ trợ MA20 |
+| **KLB** | HOSE | 24,500 | **99** | 48.8 | 5.86% | 0.82x | 16.33% | Sát đỉnh 52W |
+| **MSB** | HOSE | 15,950 | **97** | 129.2 | 2.08% | 0.81x | 3.13% | Nền giá siết chặt | Sát đỉnh 52W |
+| **VIC** | HOSE | 243,500 | **96** | 402.2 | 2.39% | 0.84x | 3.45% | Nền giá siết chặt | Test hỗ trợ MA20 |
+| **ABB** | UPCOM | 14,900 | **94** | 15.2 | 3.0% | 1.52x | 8.72% | Sát đỉnh 52W |
+| **NVB** | HNX | 16,300 | **93** | 40.3 | 7.89% | 2.64x | 24.54% | Đạt chuẩn Trend |
+| **AAS** | UPCOM | 10,500 | **93** | 22.2 | 9.93% | 0.8x | 26.67% | Đạt chuẩn Trend |
+| **NAF** | HOSE | 54,700 | **92** | 43.1 | 2.66% | 1.14x | 8.59% | Sát đỉnh 52W |
+| **VPI** | HOSE | 61,300 | **91** | 126.0 | 3.58% | 1.24x | 6.53% | Sát đỉnh 52W |
+| **VJC** | HOSE | 137,500 | **85** | 126.7 | 2.72% | 1.31x | 6.69% | Đạt chuẩn Trend |
 
 ---
 
@@ -28,6 +31,6 @@
 ---
 
 ### Nhật ký nguồn dữ liệu (Chẩn đoán kỹ thuật)
-- **Nguồn danh sách mã:** Vietcap (1516 mã)
-- **Nguồn dữ liệu giá thành công:** DNSE: 122 mã
+- **Nguồn danh sách mã:** Vietcap (1515 mã)
+- **Nguồn dữ liệu giá thành công:** DNSE: 123 mã
 - **Số mã lấy được chỉ số cơ bản (FA):** 0 mã
