@@ -1,6 +1,6 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (29/12/2026 02:20 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (29/12/2026 23:43 GMT+7)
 
-- Tổng số mã đủ điều kiện thanh khoản phân tích: **118 mã**
+- Tổng số mã đủ điều kiện thanh khoản phân tích: **120 mã**
 - Số mã đạt chuẩn **Swing Trading**: **6 mã**
 - Số mã đạt chuẩn **Đầu tư cơ bản**: **0 mã**
 
@@ -10,12 +10,12 @@
 
 | Mã | Sàn | Giá | RS Rating | GTGD 20P (Tỷ) | ATR (%) | Vol/TB20 | Biên độ 5P | Tín hiệu nổi bật |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KLB** | HOSE | 27,450 | **99** | 49.6 | 5.93% | 0.52x | 12.02% | Sát đỉnh 52W |
-| **PET** | HOSE | 53,900 | **98** | 21.6 | 3.96% | 1.24x | 7.61% | Đạt chuẩn Trend |
-| **VIC** | HOSE | 244,000 | **97** | 392.2 | 2.31% | 2.09x | 4.1% | Bùng nổ Vol (2.09x) | Nền giá siết chặt | Test hỗ trợ MA20 |
-| **ABB** | UPCOM | 15,800 | **96** | 38.4 | 2.76% | 4.78x | 9.49% | Sát đỉnh 52W |
-| **NAF** | HOSE | 54,900 | **94** | 45.6 | 2.5% | 0.64x | 2.19% | Nền giá siết chặt | Sát đỉnh 52W |
-| **VJC** | HOSE | 142,200 | **87** | 130.1 | 2.95% | 1.05x | 6.89% | Đạt chuẩn Trend |
+| **KLB** | HOSE | 28,250 | **99** | 49.5 | 6.02% | 1.18x | 13.63% | Sát đỉnh 52W |
+| **PET** | HOSE | 53,800 | **98** | 28.9 | 3.98% | 5.35x | 7.43% | Đạt chuẩn Trend |
+| **ABB** | UPCOM | 16,000 | **97** | 49.2 | 2.86% | 4.64x | 9.38% | Bùng nổ Vol (4.64x) | Sát đỉnh 52W |
+| **VIC** | HOSE | 244,000 | **96** | 410.4 | 2.29% | 1.66x | 4.1% | Nền giá siết chặt | Test hỗ trợ MA20 |
+| **NAF** | HOSE | 55,100 | **94** | 44.5 | 2.41% | 0.65x | 2.36% | Nền giá siết chặt | Sát đỉnh 52W |
+| **VJC** | HOSE | 143,900 | **88** | 132.8 | 2.95% | 1.09x | 7.78% | Đạt chuẩn Trend |
 
 ---
 
@@ -28,6 +28,6 @@
 ---
 
 ### Nhật ký nguồn dữ liệu (Chẩn đoán kỹ thuật)
-- **Nguồn danh sách mã:** Vietcap (1515 mã)
-- **Nguồn dữ liệu giá thành công:** DNSE: 118 mã
+- **Nguồn danh sách mã:** Vietcap (1514 mã)
+- **Nguồn dữ liệu giá thành công:** DNSE: 120 mã
 - **Số mã lấy được chỉ số cơ bản (FA):** 0 mã
