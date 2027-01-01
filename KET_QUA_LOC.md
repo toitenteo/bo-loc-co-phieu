@@ -1,4 +1,4 @@
-# Báo Cáo Quét Cổ Phiếu Tự Động (31/12/2026 23:39 GMT+7)
+# Báo Cáo Quét Cổ Phiếu Tự Động (01/01/2027 23:52 GMT+7)
 
 - Tổng số mã đủ điều kiện thanh khoản phân tích: **118 mã**
 - Số mã đạt chuẩn **Swing Trading**: **6 mã**
